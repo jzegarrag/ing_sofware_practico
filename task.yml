@@ -1,0 +1,15 @@
+name: Tarea Técnica
+description: Tarea de desarrollo, configuración o pruebas
+title: "[TASK] "
+labels: ["task"]
+body:
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Descripción de la tarea técnica
+    validations:
+      required: true
+  - type: input
+    id: hu_relacionada
+    attributes:
+      label: Historia de Usuario relacionada (Ej. #1)
